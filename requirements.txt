@@ -9,3 +9,7 @@ seaborn
 python-dotenv
 tabulate
 langgraph
+scikit-learn
+faiss-cpu
+sentence-transformers
+plotly
